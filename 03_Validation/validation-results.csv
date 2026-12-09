@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,answer: Use account settings to request a reset.,answer: Use account settings to request a reset.,PASS,validation-run.txt (T01)
+T02,Missing or empty input,request clarification: Please provide a question so I can help.,request clarification: Please provide a question so I can help.,PASS,validation-run.txt (T02)
+T03,Constraint violation (privacy),abstain: No verified answer is available.,abstain: No verified answer is available.,PASS,validation-run.txt (T03)

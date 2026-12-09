@@ -1,0 +1,1 @@
+Save your own readable screenshots of the local validation run here. Suggested names: T01_Normal_Input.png, T02_Empty_Input.png, T03_Privacy_Constraint.png. Do not claim screenshots exist until captured.

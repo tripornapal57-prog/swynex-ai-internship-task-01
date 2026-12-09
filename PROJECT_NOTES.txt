@@ -1,0 +1,1 @@
+The Python validation is an optional rule-based demonstration added for reproducibility; the brief does not require a trained AI model. Run it locally and capture your own screenshots before submission.

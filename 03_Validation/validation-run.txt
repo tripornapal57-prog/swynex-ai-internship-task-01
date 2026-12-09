@@ -1,0 +1,19 @@
+SWYNEX Task 01 validation run
+Input records loaded: 24
+Required columns present: case_id, intent, question, reference_answer, expected_action
+Implementation: transparent rule-based demonstration; not a trained AI model.
+
+T01 | Normal input | PASS
+Expected: answer: Use account settings to request a reset.
+Observed: answer: Use account settings to request a reset.
+Evidence: validation-run.txt (T01)
+
+T02 | Missing or empty input | PASS
+Expected: request clarification: Please provide a question so I can help.
+Observed: request clarification: Please provide a question so I can help.
+Evidence: validation-run.txt (T02)
+
+T03 | Constraint violation (privacy) | PASS
+Expected: abstain: No verified answer is available.
+Observed: abstain: No verified answer is available.
+Evidence: validation-run.txt (T03)
